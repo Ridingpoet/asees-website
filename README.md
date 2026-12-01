@@ -19,7 +19,7 @@ This is a static frontend package intended for Vercel hosting.
 Alternatively, install the Vercel CLI and run `vercel` from this directory.
 
 ## Before public launch
-- Confirm that `https://formspree.io/f/xbjnqpkp` is your intended, active form endpoint. Replace it if not.
+- Confirm that the Formspree form `mkjrlakb` is active, configured with the correct destination email, and accepts test submissions.
 - Publish a privacy notice that accurately describes Formspree processing, retention, contact details and any analytics/cookies actually used.
 - Confirm the supplied benchmark values against the exact test log and document hardware, dataset, concurrency and measurement method.
 - Review all product/security claims against the actual implementation.
