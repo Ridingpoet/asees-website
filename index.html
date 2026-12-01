@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="Privacy-preserving identity tokenization and anomaly detection for financial data workflows. Synthetic evaluation results and design-partner information.">
+  <title>asees.si | Privacy-Preserving Identity & Anomaly Engine</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="asees.si home">
+        <span>asees</span><span class="brand-muted">.si</span>
+        <span class="version">EVALUATION BUILD V1.0</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#sandbox">Scenarios</a>
+        <a href="#suite-results">Test evidence</a>
+        <a href="#architecture">Architecture</a>
+        <a class="nav-cta" href="#design-partner">Request an evaluation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="eyebrow"><span class="pulse"></span> PRIVACY-PRESERVING DATA PROCESSING</div>
+      <h1>Preserve identity relationships.<br><span>Reduce raw PII exposure.</span></h1>
+      <p class="hero-copy">A self-hostable processing architecture for deterministic identity tokenization, configurable financial-crime detection and anomaly scoring on protected data.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#sandbox">Explore synthetic scenarios</a>
+        <a class="button button-secondary" href="#suite-results">Review test evidence</a>
+      </div>
+      <p class="scope-note">Prototype evaluation build. Results shown on this page are synthetic test evidence and illustrative scenarios, not a live connection to the detection engine.</p>
+    </section>
+
+    <section class="section container" id="sandbox">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">ILLUSTRATIVE WALKTHROUGH</p>
+          <h2>Explore the processing scenarios</h2>
+          <p>Select a scenario to inspect representative input, protected output and the corresponding test objective.</p>
+        </div>
+        <span class="status-pill">Synthetic data only</span>
+      </div>
+      <div class="panel">
+        <div class="scenario-tabs" role="group" aria-label="Choose a synthetic scenario">
+          <button class="scenario-button is-active" type="button" data-scenario="structuring" aria-pressed="true">AML structuring</button>
+          <button class="scenario-button" type="button" data-scenario="card_testing" aria-pressed="false">Card testing</button>
+          <button class="scenario-button" type="button" data-scenario="isolation_forest" aria-pressed="false">Isolation Forest</button>
+        </div>
+        <div class="scenario-grid">
+          <section class="code-card" aria-labelledby="input-title">
+            <div class="code-card-heading"><h3 id="input-title">01 / Representative input</h3><span class="tag tag-amber">Synthetic identifiers</span></div>
+            <pre id="input-json" tabindex="0" aria-label="Scenario input JSON"></pre>
+          </section>
+          <section class="code-card" aria-labelledby="output-title">
+            <div class="code-card-heading"><h3 id="output-title">02 / Representative protected output</h3><span class="tag tag-green">Illustrative mapping</span></div>
+            <pre id="output-json" tabindex="0" aria-label="Scenario output JSON"></pre>
+          </section>
+          <section class="code-card result-card" aria-labelledby="result-title">
+            <div class="code-card-heading"><h3 id="result-title">03 / Test objective</h3><span class="tag tag-blue">Not live execution</span></div>
+            <div id="alert-box" class="alerts" aria-live="polite"></div>
+          </section>
+        </div>
+        <p class="disclaimer">These scenario panels display authored examples. They do not call an API, execute tokenization, query a database or run the Isolation Forest model in the browser.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="suite-results">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">SYNTHETIC TEST EVIDENCE</p>
+          <h2>Reported stress-suite results</h2>
+          <p>Figures below reflect the supplied local test-run summary. They are not independent certification or production service-level guarantees.</p>
+        </div>
+        <span class="status-pill status-green">81 / 81 assertions passed</span>
+      </div>
+      <div class="metrics-grid">
+        <article class="metric"><strong>81 / 81</strong><span>Assertions passed</span><small>Reported run: 4.64 seconds</small></article>
+        <article class="metric"><strong>5,000</strong><span>Identity and mapping inserts</span><small>Reported elapsed time: 1.27 seconds</small></article>
+        <article class="metric"><strong>12</strong><span>Isolation Forest feature dimensions</span><small>12-dimensional feature vector</small></article>
+        <article class="metric"><strong>&lt;159 ms</strong><span>10k alert query</span><small>Reported query measurement</small></article>
+      </div>
+      <div class="evidence-grid">
+        <article class="evidence-card">
+          <h3>Tokenization &amp; persistence</h3>
+          <ul>
+            <li><span>Stable deterministic token</span><b>0.7 ms</b></li>
+            <li><span>HMAC non-reversibility test</span><b>0.3 ms</b></li>
+            <li><span>Idempotency: 5 calls → 1 row</span><b>1.2 ms</b></li>
+            <li><span>Token revocation &amp; audit</span><b>0.6 ms</b></li>
+            <li><span>5,000 mappings, no conflicts</span><b>1,270 ms</b></li>
+          </ul>
+        </article>
+        <article class="evidence-card">
+          <h3>AML &amp; fraud test cases</h3>
+          <ul>
+            <li><span>Card testing alert on probe #5</span><b>56.7 ms</b></li>
+            <li><span>Structuring alert on band transaction #3</span><b>43.5 ms</b></li>
+            <li><span>Impossible-travel rule</span><b>0.6 ms</b></li>
+            <li><span>No alerts on tested normal users</span><b>402.5 ms</b></li>
+            <li><span>Suppression logic</span><b>15.2 ms</b></li>
+          </ul>
+        </article>
+        <article class="evidence-card">
+          <h3>ML &amp; API checks</h3>
+          <ul>
+            <li><span>12-dimensional feature extraction</span><b>2.0 ms</b></li>
+            <li><span>Amount z-score test</span><b>1.3 ms</b></li>
+            <li><span>Train &amp; persist model</span><b>32.7 ms</b></li>
+            <li><span>ML anomaly vs normal score</span><b>45.3 ms</b></li>
+            <li><span>POST /identities API test</span><b>801 ms</b></li>
+          </ul>
+        </article>
+      </div>
+      <p class="method-note"><strong>Interpretation:</strong> 81/81 means the reported assertions passed for the supplied synthetic test suite. It does not mean 100% real-world detection accuracy, zero false positives in live populations, regulatory approval or production readiness. Benchmark hardware, concurrency, dataset composition and measurement methodology should be documented before using these figures as comparative performance claims.</p>
+    </section>
+
+    <section class="section container" id="architecture">
+      <div class="section-heading centered">
+        <p class="kicker">ARCHITECTURE</p>
+        <h2>Separate privacy controls from detection logic</h2>
+        <p>The evaluation proposition is that detection capabilities can be connected and configured while identity handling remains governed by a defined privacy boundary.</p>
+      </div>
+      <div class="architecture">
+        <div class="architecture-step"><span>01</span><div><h3>Controlled data ingress</h3><p>Customer and transaction data enters the institution-controlled processing boundary.</p></div></div>
+        <div class="architecture-arrow" aria-hidden="true">↓</div>
+        <div class="architecture-step architecture-highlight"><span>02</span><div><h3>Identity protection layer</h3><p>Deterministic HMAC-based mapping, stable references, access controls and auditable rehydration workflows.</p></div></div>
+        <div class="architecture-arrow" aria-hidden="true">↓</div>
+        <div class="architecture-branches">
+          <div class="architecture-step"><span>03A</span><div><h3>Configured AML / fraud rules</h3><p>Pattern detection such as structuring and card testing.</p></div></div>
+          <div class="architecture-step"><span>03B</span><div><h3>Anomaly scoring</h3><p>12-dimensional Isolation Forest evaluation on engineered features.</p></div></div>
+        </div>
+        <div class="architecture-arrow" aria-hidden="true">↓</div>
+        <div class="architecture-step"><span>04</span><div><h3>Auditable outcomes</h3><p>Detection evidence and protected identity references, with controlled access when rehydration is authorised.</p></div></div>
+      </div>
+      <p class="method-note">The exact data fields, retention behaviour, deployment boundary and access model must be verified against the implementation and deployment configuration. Tokenization alone does not eliminate all re-identification or inference risks.</p>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading centered">
+        <p class="kicker">EVALUATION SCOPE</p>
+        <h2>What a design-partner evaluation can establish</h2>
+      </div>
+      <div class="three-cards">
+        <article class="info-card"><span class="card-number">01</span><h3>Data-boundary review</h3><p>Map where raw identifiers enter, where tokens are generated, what is persisted and which components can access sensitive values.</p></article>
+        <article class="info-card"><span class="card-number">02</span><h3>Use-case configuration</h3><p>Assess how an institution's chosen AML or fraud pattern can be configured against its own governed requirements.</p></article>
+        <article class="info-card"><span class="card-number">03</span><h3>Evidence-led validation</h3><p>Agree test data, expected outcomes, performance conditions, failure cases and acceptance criteria before evaluation.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="design-partner">
+      <div class="contact-panel">
+        <p class="kicker">DESIGN PARTNER PROGRAMME</p>
+        <h2>Explore a controlled technical evaluation</h2>
+        <p class="contact-copy">Discuss a scoped evaluation using synthetic or appropriately governed historical data in an agreed environment. Scope, access, security controls and timeline are agreed before any data is shared.</p>
+        <form id="partner-form" action="https://formspree.io/f/xbjnqpkp" method="POST">
+          <div class="form-row">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com" maxlength="254" required>
+          </div>
+          <div class="form-row">
+            <label for="requirement">Primary evaluation interest</label>
+            <select id="requirement" name="requirement" required>
+              <option value="AML structuring and fraud rules">AML structuring and fraud rules</option>
+              <option value="Isolation Forest anomaly scoring">Isolation Forest anomaly scoring</option>
+              <option value="Identity tokenization and mapping">Identity tokenization and mapping</option>
+              <option value="Privacy boundary and deployment review">Privacy boundary and deployment review</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Context <span class="optional">(optional)</span></label>
+            <textarea id="message" name="message" rows="3" maxlength="1500" placeholder="Briefly describe the workflow or evaluation question. Do not include customer data or sensitive information."></textarea>
+          </div>
+          <div class="honeypot" aria-hidden="true"><label for="_gotcha">Leave this field empty</label><input id="_gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+          <label class="consent"><input type="checkbox" name="privacy_acknowledged" value="yes" required><span>I understand my contact details will be processed by the form provider to deliver this enquiry. I will not submit customer or other sensitive data.</span></label>
+          <button class="button button-primary submit-button" type="submit">Submit evaluation enquiry</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="form-disclosure">This form is processed by Formspree, an external form service. Do not submit customer records, credentials, financial account details or other sensitive information. Update this disclosure and your privacy notice to reflect your actual data-handling arrangements.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="/"><span>asees</span><span class="brand-muted">.si</span></a>
+      <p>© <span id="year">2026</span> asees.si · Technical evaluation build</p>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
