@@ -12,8 +12,8 @@ const scenarioData = {
     },
     output: {
       event: "TRANSFER_REQUEST",
-      customer_reference_token: "illustrative_hmac_token_customer",
-      tax_identifier_token: "illustrative_hmac_token_identifier",
+      customer_reference_token: "illustrative_token_customer",
+      tax_identifier_token: "illustrative_token_identifier",
       amount: 9950.00,
       currency: "USD",
       identity_linkage: "stable reference illustrated; not generated at runtime"
@@ -32,7 +32,7 @@ const scenarioData = {
     },
     output: {
       event: "CARD_PROBE_BURST",
-      card_reference_token: "illustrative_hmac_token_card",
+      card_reference_token: "illustrative_token_card",
       probe_sequence: [1, 2, 3, 4, 5],
       merchant_reference: "synthetic_merchant_micro_auth"
     },
