@@ -1,41 +1,26 @@
 
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d16">
-  <meta name="author" content="asees.si">
-
+  <meta name="description" content="Privacy-preserving identity tokenization and anomaly detection for financial data workflows. Synthetic evaluation results and design-partner information.">
   <title>asees.si | Privacy-Preserving Identity &amp; Anomaly Engine</title>
-
-  <meta name="description" content="Asees is developing privacy-preserving data infrastructure for financial services, combining deterministic identity tokenization, configurable AML and fraud detection, and anomaly scoring while reducing unnecessary exposure of personally identifiable information.">
-
-  <link rel="canonical" href="https://asees.si/">
-
-  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="asees.si">
-  <meta property="og:title" content="asees.si | Preserve Identity. Reduce PII Exposure.">
-  <meta property="og:description" content="Explore privacy-preserving data infrastructure for financial services. Asees combines deterministic identity tokenization, configurable AML and fraud detection, and anomaly scoring while reducing unnecessary exposure of sensitive personal information.">
+  <meta property="og:title" content="asees.si | Privacy-Preserving Data Processing">
+  <meta property="og:description" content="Preserve identity relationships. Reduce raw PII exposure.">
   <meta property="og:url" content="https://asees.si/">
   <meta property="og:image" content="https://asees.si/og-image.png">
-  <meta property="og:image:secure_url" content="https://asees.si/og-image.png">
-  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="Asees privacy-preserving identity and data infrastructure">
-
-  <!-- Twitter / large social previews -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="asees.si | Privacy-Preserving Data Processing">
-  <meta name="twitter:description" content="Preserve identity relationships. Reduce raw PII exposure. Explore privacy-preserving data infrastructure for financial services.">
-  <meta name="twitter:image" content="https://asees.si/og-image.png">
-
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
-
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="/" aria-label="asees.si home">
@@ -119,7 +104,7 @@
           <h3>Tokenization &amp; persistence</h3>
           <ul>
             <li><span>Stable deterministic token</span><b>0.7 ms</b></li>
-            <li><span>HMAC non-reversibility test</span><b>0.3 ms</b></li>
+            <li><span>Deterministic token generation test</span><b>0.3 ms</b></li>
             <li><span>Idempotency: 5 calls → 1 row</span><b>1.2 ms</b></li>
             <li><span>Token revocation &amp; audit</span><b>0.6 ms</b></li>
             <li><span>5,000 mappings, no conflicts</span><b>1,270 ms</b></li>
@@ -158,7 +143,7 @@
       <div class="architecture">
         <div class="architecture-step"><span>01</span><div><h3>Controlled data ingress</h3><p>Customer and transaction data enters the institution-controlled processing boundary.</p></div></div>
         <div class="architecture-arrow" aria-hidden="true">↓</div>
-        <div class="architecture-step architecture-highlight"><span>02</span><div><h3>Identity protection layer</h3><p>Deterministic HMAC-based mapping, stable references, access controls and auditable rehydration workflows.</p></div></div>
+        <div class="architecture-step architecture-highlight"><span>02</span><div><h3>Identity protection layer</h3><p>Deterministic identity mapping, stable references, access controls and auditable, authorised identity recovery workflows.</p></div></div>
         <div class="architecture-arrow" aria-hidden="true">↓</div>
         <div class="architecture-branches">
           <div class="architecture-step"><span>03A</span><div><h3>Configured AML / fraud rules</h3><p>Pattern detection such as structuring and card testing.</p></div></div>
